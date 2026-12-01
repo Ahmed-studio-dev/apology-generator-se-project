@@ -1,6 +1,6 @@
 # Apology Generator — Software Engineering Project
 
-**Course:** Software Engineering · **Section:** C3B · **Instructor:** Sir Umer Farooq
+**Course:** Software Engineering · **Section:** C3B · **Instructor:** Sir Umer Mehmood
 
 **Team:** Ramza Naz (F25CSC053) · Ahmed Raza (F25CSC085) · Tabassum Batool (F25CSC091)
 
