@@ -1,0 +1,10 @@
+{
+  "name": "apology-generator-se-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Apology Generator - Software Engineering university project. Zero-dependency offline demo with optional AI integration.",
+  "main": "backend/server.js",
+  "scripts": {"start":"node backend/server.js", "test":"node --test testing/*.test.js"},
+  "engines":{"node":">=18"},
+  "license":"UNLICENSED"
+}

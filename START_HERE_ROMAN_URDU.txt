@@ -1,0 +1,30 @@
+APOLOGY GENERATOR - FINAL PROJECT (C3B)
+
+Bhai, poora project code + documentation yahan arranged hai.
+
+PC par chalane ka tareeqa:
+1) Node.js 18+ install karo.
+2) Is ZIP ko Extract All karo. Folder ke andar package.json nazar aani chahiye.
+3) Wahi folder khol kar Windows par START_WINDOWS.bat double-click karo.
+   Ya Command Prompt/PowerShell mein: npm start
+4) Browser mein http://localhost:3000 kholo.
+5) 3 drafts generate karo, language options check karo, draft save/delete karo.
+6) Tests ke liye terminal mein npm test chalao (verified: 8 automated tests passed).
+
+DOCUMENTS:
+- documentation/ ke andar PDF aur Word dono formats hain.
+- diagrams/ mein editable diagrams hain.
+- Evidence/Trello screenshot asli user-provided image hai.
+- README.md mein full project setup aur limitations likhi hain.
+
+SUBMISSION:
+1) Real app/VS Code/GitHub screenshots apne laptop par lo (screenshots/README_CAPTURE_INSTRUCTIONS.md).
+2) Trello board mein requirements 14 FR + 8 NFR ke according update/verify karo.
+3) Complete extracted project FOLDER ke CONTENTS ko GitHub repository par upload karo.
+4) GitHub link accessible verify karo, phir LMS par link submit karo.
+
+IMPORTANT HONEST NOTE:
+- Project ka free offline generator rule-based hai; trained AI nahi.
+- Optional external AI API key/model without a valid account configured nahi hai.
+- No GitHub/LMS upload has been performed here.
+- PDF Export means browser Print -> Save as PDF; laptop par manually check karo.

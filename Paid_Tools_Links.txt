@@ -1,0 +1,10 @@
+Apology Generator — Paid Tools Disclosure (update before submission)
+
+The default working application in this repository runs offline with Node.js and uses no paid APIs, paid packages, or mandatory subscriptions.
+
+The optional AI provider integration is NOT configured and was NOT executed in the packaged automated tests.
+
+The course group should update this file if any paid/premium tools were actually used to develop, design, host, or demonstrate the project. For each such tool, include the actual name, URL and purpose.
+
+DO NOT claim that a premium service was used merely because Trello displays a promotional/trial banner; confirm the group's real usage.
+DO NOT upload credentials or billing information.

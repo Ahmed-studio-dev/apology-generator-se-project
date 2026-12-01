@@ -1,0 +1,17 @@
+APOLOGY GENERATOR - SUBMIT TONIGHT / 01 DECEMBER 2026
+
+1. Extract the final GitHub-ready ZIP. Open Apology_Generator_FINAL_Submission.
+2. Verify README.md + package.json + backend/ + frontend/ + documentation/ are inside.
+3. Double-click START_WINDOWS.bat. Keep window open. Browse http://localhost:3000.
+4. Generate 3 different sample drafts. Test save/delete, languages, checklist and Print > Save as PDF.
+5. In a SECOND terminal opened at project root, run: npm test (expect 8 tests passing).
+6. Capture authentic screenshots in screenshots/: App, 3 drafts, checklist, saved drafts/reminders, VS Code, npm test, GitHub repo. Do not capture secrets.
+7. Open https://github.com/new and create EMPTY repo apology-generator-se-project (no extra README).
+8. GitHub: Add file > Upload files. Drag the CONTENTS of the extracted project folder, NOT the ZIP and NOT the outside folder.
+9. Commit. Verify README.md, backend/, frontend/, documentation/, testing/ appear at repository ROOT. Check instructor access (public with group agreement, or private+instructor invite).
+10. Copy real repository URL, paste into Software Engineering final submission in LMS, CLICK SUBMIT. Verify confirmation.
+
+PRIORITY IF TIME IS SHORT: 1) app runs; 2) upload to GitHub; 3) submit URL to LMS; 4) extra screenshots/Trello updates.
+NOT YET DONE BY ASSISTANT: actual repo upload, instructor access, LMS submission, laptop screenshots, final browser/manual tests.
+SRS APPROVAL: pending; do not forge signatures.
+GUIDE PDF: SUBMIT_TONIGHT_STEP_BY_STEP.pdf

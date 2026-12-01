@@ -1,0 +1,62 @@
+
+> apology-generator-se-project@1.0.0 test
+> node --test testing/*.test.js
+
+TAP version 13
+# Subtest: health: offline mode and frontend loads
+ok 1 - health: offline mode and frontend loads
+  ---
+  duration_ms: 52.745074
+  type: 'test'
+  ...
+# Subtest: invalid situation returns useful 400 error
+ok 2 - invalid situation returns useful 400 error
+  ---
+  duration_ms: 14.935029
+  type: 'test'
+  ...
+# Subtest: generation returns 3 distinct drafts for English, Roman Urdu and Urdu
+ok 3 - generation returns 3 distinct drafts for English, Roman Urdu and Urdu
+  ---
+  duration_ms: 15.794237
+  type: 'test'
+  ...
+# Subtest: tone, length, format and relationship affect output
+ok 4 - tone, length, format and relationship affect output
+  ---
+  duration_ms: 1.114714
+  type: 'test'
+  ...
+# Subtest: checklist provides six feedback elements and improve is non-destructive
+ok 5 - checklist provides six feedback elements and improve is non-destructive
+  ---
+  duration_ms: 13.604452
+  type: 'test'
+  ...
+# Subtest: situation presets endpoint
+ok 6 - situation presets endpoint
+  ---
+  duration_ms: 5.478187
+  type: 'test'
+  ...
+# Subtest: draft history and reminders CRUD are isolated by session
+ok 7 - draft history and reminders CRUD are isolated by session
+  ---
+  duration_ms: 42.04695
+  type: 'test'
+  ...
+# Subtest: validation, missing endpoints, bad JSON and static path protection
+ok 8 - validation, missing endpoints, bad JSON and static path protection
+  ---
+  duration_ms: 6.951556
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 247.775267
